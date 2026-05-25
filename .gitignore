@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local config
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Generated outputs and logs
+outputs/
+logs/
+calibration_results/
+eval_sample/
+_docx_render*/
+_candidate_images_sheet.jpg
+
+# Data: keep only the synthetic demo image
+data/**
+!data/
+!data/input/
+!data/input/exemplo_ferida_sintetica.png
+datasets/
+neural/datasets/raw/
+neural/datasets/processed/
+neural/experiments/
+
+# Model artifacts and large arrays
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npy
+*.npz
+
+# Generated documents and archives
+*.docx
+*.pdf
+*.zip
+*.7z
+*.rar
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

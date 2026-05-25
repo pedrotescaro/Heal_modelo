@@ -1,0 +1,22 @@
+{
+  "name": "sombra_forte",
+  "description": "Iluminação desigual com sombras pronunciadas. Requer thresholds mais relaxados para necrose.",
+  "profile": "sombra_forte",
+  "dark_l_thr": 95.0,
+  "dark_v_thr": 85.0,
+  "dark_signal_thr": 100.0,
+  "red_a_thr": 142.0,
+  "red_gap_thr": 22.0,
+  "red_excess_thr": 18.0,
+  "yellow_b_thr": 140.0,
+  "yellow_sig_thr": 18.0,
+  "light_l_thr": 118.0,
+  "pink_l_thr": 165.0,
+  "pink_signal_thr": 6.0,
+  "low_texture_thr": 250.0,
+  "high_texture_thr": 520.0,
+  "sat_soft_thr": 85.0,
+  "calibrated_on": "",
+  "calibrated_images": 0,
+  "mean_dice": 0.0
+}
